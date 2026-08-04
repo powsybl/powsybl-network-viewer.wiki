@@ -6,3 +6,4 @@ Welcome to the powsybl-network-viewer wiki!
 
 - Latest migration guides
   - [powsybl-network-viewer 1.9.0](Migration-guide-v1.9.0)
+  - [powsybl-network-viewer 3.7.0](Migration-guide-v3.7.0)
